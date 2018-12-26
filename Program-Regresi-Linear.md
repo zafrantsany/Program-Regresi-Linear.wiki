@@ -1,6 +1,6 @@
 # Program Regresi Linear
 
-*m 
+* Deskripsi Program
 * Installation
 * Penjelasan Program
 * Flow Chart
@@ -9,9 +9,6 @@
 * Pembagian Tugas
 
 ## Deskripsi Program 
-
-
-
 ## Installation
 ## Penjelasan Program
 ## Flow Chart
